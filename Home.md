@@ -1,1 +1,21 @@
-Welcome to the elasticsearch-rest-plus wiki!
+# elasticsearch-rest-plus 组件
+[![Build Status](https://api.travis-ci.org/com.gtihub.xphsc/elasticsearch-rest-plus.svg?branch=master)]
+ [![Maven central](https://maven-badges.herokuapp.com/maven-central/com.github.xphsc/elasticsearch-rest-plus/badge.svg)]
+[![APACHE 2 License](https://img.shields.io/badge/license-Apache2-blue.svg?style=flat)](LICENSE)
+ 
+##
+elasticsearch-rest-plus 组件 支持ElasticsearchTemplate
+
+
+
+## 
+* [1.集成通用 elasticsearch-rest-plus](https://github.com/xphsc/easyjdbc/wiki/1.%E9%9B%86%E6%88%90%E9%80%9A%E7%94%A8easyjdbc)
+    * [1.1 和 Spring 集成](https://github.com/xphsc/easyjdbc/wiki/1.1-spring)
+    * [1.2 和 Spring Boot 集成](https://github.com/xphsc/easyjdbc/wiki/1.2-Spring-Boot)
+* [2.使用通用 elasticsearch-rest-plus](https://github.com/xphsc/easyjdbc/wiki/use-easyjdbc)
+* [3.对象关系映射](https://github.com/xphsc/easyjdbc/wiki/3-Object-mapping)
+    * [3.1 简单示例](https://github.com/xphsc/easyjdbc/wiki/3.1-simple)
+  
+
+
+##  欢迎尝试！喜欢记得star哟~
