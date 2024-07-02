@@ -18,9 +18,9 @@ elasticsearch-rest-plus 组件 支持ElasticsearchTemplate
     * [3.1 简单示例](https://github.com/xphsc/elasticsearch-rest-plus/wiki/3.1-simple)
     * [3.2 es映射](https://github.com/xphsc/elasticsearch-rest/wiki/3.2-es-mapping)
  * [3.3 QueryCriteria查询](https://github.com/xphsc/elasticsearch-rest/wiki/3.3-Query-Criteria)
+ * [4 searchQuery查询](https://github.com/xphsc/elasticsearch-rest/wiki/4.searchQuery)
 
 
-  
 
 
 ##  欢迎尝试！喜欢记得star哟~
