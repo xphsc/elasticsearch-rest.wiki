@@ -6,4 +6,5 @@
 * [3.对象关系映射](https://github.com/xphsc/elasticsearch-rest-plus/wiki/3-Object-mapping)
     * [3.1 简单示例](https://github.com/xphsc/elasticsearch-rest-plus/wiki/3.1-simple)
      * [3.2 es映射](https://github.com/xphsc/elasticsearch-rest/wiki/3.2-es-mapping)
-  
+* [4 searchQuery查询](https://github.com/xphsc/elasticsearch-rest/wiki/4.searchQuery)
+* [5 aggregate聚合](https://github.com/xphsc/elasticsearch-rest/wiki/5.aggregate%E2%80%90query)  
